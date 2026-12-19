@@ -1,104 +1,59 @@
 <div align="center">
 
-<img src="./matrix-top.svg" alt="" width="100%"/>
+<img src="./assets/hero.svg" width="100%" alt="Francisco Rafael Pires Veiga — Data Science & Engineering · Computer Engineer · MSc student @ UTAD · open to new challenges"/>
 
-
-# Francisco Rafael Pires Veiga
-
-<img src="./terminal.svg" alt="fastfetch – Francisco Rafael Pires Veiga" width="80%"/>
+</div>
 
 <br/>
 
-[🇬🇧 English](#english) · [🇵🇹 Português](#portugues)
+Computer Engineer from **UTAD**, now pursuing an **MSc in Data Science & Engineering**. I work across paradigms, from systems languages to functional and data-oriented ones, and I'm looking for **internships, roles and collaborative projects** in data engineering and software development.
 
-</div>
+<br/>
 
----
+| | Degree | Institution | |
+| :-: | :-- | :-- | :-- |
+| ◐ | MSc · Data Science & Engineering | UTAD | in progress |
+| ● | BSc · Computer Engineering | UTAD | completed |
 
-<a name="english"></a>
+<br/>
 
-## 🇬🇧 English
+### Stack
 
-<div align="center">
+<sub><code>languages</code></sub><br/>
+![Python](https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=2DD4BF) ![C](https://img.shields.io/badge/C-161B22?style=flat-square&logo=c&logoColor=2DD4BF) ![C++](https://img.shields.io/badge/C%2B%2B-161B22?style=flat-square&logo=cplusplus&logoColor=2DD4BF) ![C#](https://img.shields.io/badge/C%23-161B22?style=flat-square&logo=dotnet&logoColor=2DD4BF) ![Rust](https://img.shields.io/badge/Rust-161B22?style=flat-square&logo=rust&logoColor=2DD4BF) ![JavaScript](https://img.shields.io/badge/JavaScript-161B22?style=flat-square&logo=javascript&logoColor=2DD4BF) ![Haskell](https://img.shields.io/badge/Haskell-161B22?style=flat-square&logo=haskell&logoColor=2DD4BF) ![SQL](https://img.shields.io/badge/SQL-161B22?style=flat-square&logo=mysql&logoColor=2DD4BF) ![HTML](https://img.shields.io/badge/HTML-161B22?style=flat-square&logo=html5&logoColor=2DD4BF) ![CSS](https://img.shields.io/badge/CSS-161B22?style=flat-square&logo=css&logoColor=2DD4BF)
 
-![Open](https://img.shields.io/badge/Open_to-new_challenges-8B5CF6?style=for-the-badge&labelColor=2e1065)
+<sub><code>tools</code></sub><br/>
+![Docker](https://img.shields.io/badge/Docker-161B22?style=flat-square&logo=docker&logoColor=FB7185)
 
-</div>
-
-### About me
-
-Computer Engineering graduate from the University of Trás-os-Montes and Alto Douro (UTAD), currently pursuing a Master's degree in Data Science & Engineering at the same institution. I have a solid foundation in software development across several programming paradigms, from systems-level languages to functional and data-oriented ones, and I work comfortably in both Linux and Windows environments.
-
-### Looking for challenges
-
-I am actively seeking new challenges, including professional opportunities, internships and collaborative projects, where I can apply my technical background, keep learning, and grow in the fields of software development and data engineering.
-
-### Education
-
-| Degree | Institution | Status |
-| :-- | :-- | :-- |
-| MSc in Data Science & Engineering | UTAD | In progress |
-| BSc in Computer Engineering | UTAD | Completed |
-
-### Skills
-
-**Languages**<br/>
-![Python](https://img.shields.io/badge/Python-8B5CF6?style=flat-square&labelColor=2e1065&logo=python&logoColor=white) ![C](https://img.shields.io/badge/C-8B5CF6?style=flat-square&labelColor=2e1065&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/C++-8B5CF6?style=flat-square&labelColor=2e1065&logo=cplusplus&logoColor=white) ![C#](https://img.shields.io/badge/C%23-8B5CF6?style=flat-square&labelColor=2e1065&logo=csharp&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-8B5CF6?style=flat-square&labelColor=2e1065&logo=rust&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-8B5CF6?style=flat-square&labelColor=2e1065&logo=javascript&logoColor=white) ![Haskell](https://img.shields.io/badge/Haskell-8B5CF6?style=flat-square&labelColor=2e1065&logo=haskell&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-8B5CF6?style=flat-square&labelColor=2e1065) ![HTML](https://img.shields.io/badge/HTML-8B5CF6?style=flat-square&labelColor=2e1065&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-8B5CF6?style=flat-square&labelColor=2e1065&logo=css3&logoColor=white)
-
-**Operating systems**<br/>
-![Ubuntu](https://img.shields.io/badge/Ubuntu_24.04_LTS-8B5CF6?style=flat-square&labelColor=2e1065&logo=ubuntu&logoColor=white) ![Windows](https://img.shields.io/badge/Windows_11-8B5CF6?style=flat-square&labelColor=2e1065&logo=windows11&logoColor=white)
-
-### Contact
-
-[![Email](https://img.shields.io/badge/Email-franrafpiresveiga@gmail.com-8B5CF6?style=for-the-badge&labelColor=2e1065&logo=gmail&logoColor=white)](mailto:franrafpiresveiga@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Francisco_Veiga-8B5CF6?style=for-the-badge&labelColor=2e1065&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/francisco-rafael-pires-veiga-7558943b5/)
-[![Discord](https://img.shields.io/badge/Discord-__.__.__.__.____batman__-8B5CF6?style=for-the-badge&labelColor=2e1065&logo=discord&logoColor=white)](https://discord.com/users/_._._._.__batman_)
-
----
-
-<a name="portugues"></a>
-
-## 🇵🇹 Português
-
-<div align="center">
-
-![Open](https://img.shields.io/badge/Aberto_a-novos_desafios-8B5CF6?style=for-the-badge&labelColor=2e1065)
-
-</div>
-
-### Sobre mim
-
-Licenciado em Engenharia Informática pela Universidade de Trás-os-Montes e Alto Douro (UTAD), encontro-me atualmente a frequentar o Mestrado em Engenharia e Ciência de Dados na mesma instituição. Possuo uma base sólida em desenvolvimento de software em vários paradigmas de programação, desde linguagens de baixo nível a linguagens funcionais e orientadas a dados, e trabalho com à-vontade em ambientes Linux e Windows.
-
-### À procura de desafios
-
-Encontro-me à procura de novos desafios, nomeadamente oportunidades profissionais, estágios e projetos colaborativos, nos quais possa aplicar a minha formação técnica, continuar a aprender e evoluir nas áreas do desenvolvimento de software e da ciência de dados.
-
-### Formação
-
-| Grau | Instituição | Estado |
-| :-- | :-- | :-- |
-| Mestrado em Engenharia e Ciência de Dados | UTAD | Em curso |
-| Licenciatura em Engenharia Informática | UTAD | Concluída |
-
-### Competências
-
-**Linguagens**<br/>
-![Python](https://img.shields.io/badge/Python-8B5CF6?style=flat-square&labelColor=2e1065&logo=python&logoColor=white) ![C](https://img.shields.io/badge/C-8B5CF6?style=flat-square&labelColor=2e1065&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/C++-8B5CF6?style=flat-square&labelColor=2e1065&logo=cplusplus&logoColor=white) ![C#](https://img.shields.io/badge/C%23-8B5CF6?style=flat-square&labelColor=2e1065&logo=csharp&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-8B5CF6?style=flat-square&labelColor=2e1065&logo=rust&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-8B5CF6?style=flat-square&labelColor=2e1065&logo=javascript&logoColor=white) ![Haskell](https://img.shields.io/badge/Haskell-8B5CF6?style=flat-square&labelColor=2e1065&logo=haskell&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-8B5CF6?style=flat-square&labelColor=2e1065) ![HTML](https://img.shields.io/badge/HTML-8B5CF6?style=flat-square&labelColor=2e1065&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-8B5CF6?style=flat-square&labelColor=2e1065&logo=css3&logoColor=white)
-
-**Sistemas operativos**<br/>
-![Ubuntu](https://img.shields.io/badge/Ubuntu_24.04_LTS-8B5CF6?style=flat-square&labelColor=2e1065&logo=ubuntu&logoColor=white) ![Windows](https://img.shields.io/badge/Windows_11-8B5CF6?style=flat-square&labelColor=2e1065&logo=windows11&logoColor=white)
-
-### Contactos
-
-[![Email](https://img.shields.io/badge/Email-franrafpiresveiga@gmail.com-8B5CF6?style=for-the-badge&labelColor=2e1065&logo=gmail&logoColor=white)](mailto:franrafpiresveiga@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Francisco_Veiga-8B5CF6?style=for-the-badge&labelColor=2e1065&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/francisco-rafael-pires-veiga-7558943b5/)
-[![Discord](https://img.shields.io/badge/Discord-__.__.__.__.____batman__-8B5CF6?style=for-the-badge&labelColor=2e1065&logo=discord&logoColor=white)](https://discord.com/users/_._._._.__batman_)
+<sub><code>systems</code></sub><br/>
+![Ubuntu 24.04 LTS](https://img.shields.io/badge/Ubuntu_24.04_LTS-161B22?style=flat-square&logo=ubuntu&logoColor=38BDF8) ![Fedora 45](https://img.shields.io/badge/Fedora_45-161B22?style=flat-square&logo=fedora&logoColor=38BDF8) ![Windows 11](https://img.shields.io/badge/Windows_11-161B22?style=flat-square)
 
 <br/>
 
 <div align="center">
 
-<img src="./matrix-bottom.svg" alt="" width="100%"/>
+[![Email](https://img.shields.io/badge/Email-161B22?style=flat-square&logo=gmail&logoColor=2DD4BF)](mailto:franrafpiresveiga@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-161B22?style=flat-square&logo=linkedin&logoColor=38BDF8)](https://www.linkedin.com/in/francisco-rafael-pires-veiga-7558943b5/)
+[![Discord](https://img.shields.io/badge/Discord-161B22?style=flat-square&logo=discord&logoColor=FBBF24)](https://discord.com/users/_._._._.__batman_)
 
 </div>
+
+<br/>
+
+<details>
+<summary><b>Versão em português</b></summary>
+
+<br/>
+
+Licenciado em Engenharia Informática pela **UTAD**, a frequentar o **Mestrado em Engenharia e Ciência de Dados**. Trabalho em vários paradigmas, de linguagens de sistemas a linguagens funcionais e orientadas a dados, e procuro **estágios, oportunidades profissionais e projetos colaborativos** em engenharia de dados e desenvolvimento de software.
+
+| | Grau | Instituição | |
+| :-: | :-- | :-- | :-- |
+| ◐ | Mestrado · Engenharia e Ciência de Dados | UTAD | em curso |
+| ● | Licenciatura · Engenharia Informática | UTAD | concluída |
+
+</details>
+
+<br/>
+
+<img src="./assets/footer.svg" width="100%" alt=""/>
